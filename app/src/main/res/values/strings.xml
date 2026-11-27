@@ -1,0 +1,118 @@
+<resources>
+    <string name="app_name">WhereMyMoney</string>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Take control of your money</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_budget">Budget</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Dashboard -->
+    <string name="greeting">Hello Ranim</string>
+    <string name="balance_label">Total Balance</string>
+    <string name="balance_trend">+12% this month</string>
+    <string name="balance_subtitle">%1$d transactions recorded</string>
+    <string name="income_label">Total Income</string>
+    <string name="expense_label">Total Expenses</string>
+    <string name="recent_title">Recent Transactions</string>
+    <string name="see_all">See all</string>
+    <string name="add_transaction">Add Transaction</string>
+
+    <!-- History -->
+    <string name="history_title">Transaction History</string>
+    <string name="search_hint">Search...</string>
+    <string name="filter_all">All</string>
+    <string name="filter_income">Income</string>
+    <string name="filter_expense">Expense</string>
+
+    <!-- Add transaction -->
+    <string name="add_title">Add Transaction</string>
+    <string name="edit_title">Edit Transaction</string>
+    <string name="type_expense">Expense</string>
+    <string name="type_income">Income</string>
+    <string name="label_amount">Amount</string>
+    <string name="label_category">Category</string>
+    <string name="label_date">Date</string>
+    <string name="label_note">Description (Optional)</string>
+    <string name="choose_date">Choose a date</string>
+    <string name="save_transaction">Save Transaction</string>
+    <string name="save_edit">Update Transaction</string>
+    <string name="cancel">Cancel</string>
+    <string name="error_amount_empty">Enter an amount</string>
+    <string name="error_amount_invalid">Invalid amount</string>
+    <string name="expense_saved">Transaction saved</string>
+    <string name="expense_updated">Transaction updated</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">Statistics</string>
+    <string name="stats_overview">Expense Overview</string>
+    <string name="stats_this_month">This Month</string>
+    <string name="stats_last_month">Last Month</string>
+    <string name="stats_this_year">This Year</string>
+    <string name="stats_empty">Not enough data to display a chart yet.</string>
+    <string name="stats_total_label">Total Expenses: %1$s</string>
+    <string name="stats_comparison">Monthly Comparison</string>
+
+    <!-- Budget -->
+    <string name="budget_title">Budget</string>
+    <string name="budget_monthly">Monthly Budget</string>
+    <string name="budget_last_month">Last Month Budget</string>
+    <string name="budget_yearly">Yearly Budget</string>
+    <string name="budget_spent">Spent</string>
+    <string name="budget_percent_used">Used: %1$d%%</string>
+    <string name="budget_remaining">Remaining</string>
+    <string name="budget_warning">You\'re close to your budget! Keep going!</string>
+    <string name="budget_set_new">Set New Budget</string>
+    <string name="budget_update">Update Budget</string>
+    <string name="budget_hint">Amount (DT)</string>
+    <string name="budget_duration_label">Consumption period (you choose)</string>
+    <string name="budget_quick_month">This month</string>
+    <string name="budget_quick_30">30 days</string>
+    <string name="budget_quick_year">This year</string>
+    <string name="budget_period_format">Budget from %1$s to %2$s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_dark_mode">Dark Mode</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_budget_alerts">Budget Alerts</string>
+    <string name="settings_export">Export Data</string>
+    <string name="settings_export_pdf">Export to PDF</string>
+    <string name="settings_version">Version 1.0.0</string>
+    <string name="settings_exchange_title">Exchange rate (external API)</string>
+    <string name="settings_exchange_refresh">Refresh rates</string>
+    <string name="settings_exchange_loading">Loading rates…</string>
+    <string name="settings_exchange_error">Rates unavailable (offline)</string>
+    <string name="settings_export_done">Data exported to Downloads: %1$s</string>
+    <string name="settings_pdf_soon">PDF export coming soon</string>
+    <string name="settings_export_error">Could not export data</string>
+
+    <!-- Delete -->
+    <string name="delete_title">Delete</string>
+    <string name="delete_message">Delete this transaction?</string>
+    <string name="delete_confirm">Delete</string>
+
+    <!-- Legacy -->
+    <string name="total_label">Total Expenses</string>
+    <string name="no_expenses">No transactions yet.</string>
+    <string name="add_expense">Add transaction</string>
+    <string name="profile_title">Profile</string>
+
+    <!-- Categories (expenses) -->
+    <string name="category_food">Food</string>
+    <string name="category_transport">Transport</string>
+    <string name="category_leisure">Leisure</string>
+    <string name="category_housing">Housing</string>
+    <string name="category_health">Health</string>
+    <string name="category_other">Others</string>
+
+    <!-- Categories (income) -->
+    <string name="category_salary">Salary</string>
+    <string name="category_gift">Gift</string>
+    <string name="category_shopping">Shopping</string>
+</resources>

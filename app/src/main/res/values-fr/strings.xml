@@ -1,0 +1,118 @@
+<resources>
+    <string name="app_name">WhereMyMoney</string>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Prenez le contrôle de votre argent</string>
+
+    <!-- Navigation basse -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_history">Historique</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_budget">Budget</string>
+    <string name="nav_settings">Paramètres</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Accueil -->
+    <string name="greeting">Bonjour Ranim</string>
+    <string name="balance_label">Solde total</string>
+    <string name="balance_trend">+12% ce mois-ci</string>
+    <string name="balance_subtitle">%1$d transactions enregistrées</string>
+    <string name="income_label">Revenus totaux</string>
+    <string name="expense_label">Dépenses totales</string>
+    <string name="recent_title">Dernières transactions</string>
+    <string name="see_all">Voir tout</string>
+    <string name="add_transaction">Ajouter une transaction</string>
+
+    <!-- Historique -->
+    <string name="history_title">Historique des transactions</string>
+    <string name="search_hint">Rechercher...</string>
+    <string name="filter_all">Tout</string>
+    <string name="filter_income">Revenu</string>
+    <string name="filter_expense">Dépense</string>
+
+    <!-- Ajout -->
+    <string name="add_title">Ajouter une transaction</string>
+    <string name="edit_title">Modifier la transaction</string>
+    <string name="type_expense">Dépense</string>
+    <string name="type_income">Revenu</string>
+    <string name="label_amount">Montant</string>
+    <string name="label_category">Catégorie</string>
+    <string name="label_date">Date</string>
+    <string name="label_note">Description (facultatif)</string>
+    <string name="choose_date">Choisir une date</string>
+    <string name="save_transaction">Enregistrer la transaction</string>
+    <string name="save_edit">Modifier la transaction</string>
+    <string name="cancel">Annuler</string>
+    <string name="error_amount_empty">Entre un montant</string>
+    <string name="error_amount_invalid">Montant invalide</string>
+    <string name="expense_saved">Transaction enregistrée</string>
+    <string name="expense_updated">Transaction modifiée</string>
+
+    <!-- Statistiques -->
+    <string name="stats_title">Statistiques</string>
+    <string name="stats_overview">Vue des dépenses</string>
+    <string name="stats_this_month">Ce mois-ci</string>
+    <string name="stats_last_month">Le mois dernier</string>
+    <string name="stats_this_year">Cette année</string>
+    <string name="stats_empty">Pas encore assez de données pour afficher un graphique.</string>
+    <string name="stats_total_label">Total des dépenses : %1$s</string>
+    <string name="stats_comparison">Comparaison mensuelle</string>
+
+    <!-- Budget -->
+    <string name="budget_title">Budget</string>
+    <string name="budget_monthly">Budget mensuel</string>
+    <string name="budget_last_month">Budget du mois dernier</string>
+    <string name="budget_yearly">Budget annuel</string>
+    <string name="budget_spent">Dépensé</string>
+    <string name="budget_percent_used">Utilisé : %1$d %%</string>
+    <string name="budget_remaining">Restant</string>
+    <string name="budget_warning">Vous approchez de votre budget ! Continuez comme ça !</string>
+    <string name="budget_set_new">Nouveau budget</string>
+    <string name="budget_update">Mettre à jour le budget</string>
+    <string name="budget_hint">Montant (DT)</string>
+    <string name="budget_duration_label">Durée de consommation (vous choisissez)</string>
+    <string name="budget_quick_month">Ce mois-ci</string>
+    <string name="budget_quick_30">30 jours</string>
+    <string name="budget_quick_year">Cette année</string>
+    <string name="budget_period_format">Budget du %1$s au %2$s</string>
+
+    <!-- Paramètres -->
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_dark_mode">Mode sombre</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_budget_alerts">Alertes budget</string>
+    <string name="settings_export">Exporter les données</string>
+    <string name="settings_export_pdf">Exporter en PDF</string>
+    <string name="settings_version">Version 1.0.0</string>
+    <string name="settings_exchange_title">Taux de change (API externe)</string>
+    <string name="settings_exchange_refresh">Actualiser les taux</string>
+    <string name="settings_exchange_loading">Chargement des taux…</string>
+    <string name="settings_exchange_error">Taux indisponibles (hors ligne)</string>
+    <string name="settings_export_done">Données exportées dans Téléchargements : %1$s</string>
+    <string name="settings_pdf_soon">Export PDF bientôt disponible</string>
+    <string name="settings_export_error">Impossible d\'exporter les données</string>
+
+    <!-- Suppression -->
+    <string name="delete_title">Supprimer</string>
+    <string name="delete_message">Supprimer cette transaction ?</string>
+    <string name="delete_confirm">Supprimer</string>
+
+    <!-- Anciens écrans -->
+    <string name="total_label">Total des dépenses</string>
+    <string name="no_expenses">Aucune transaction pour le moment.</string>
+    <string name="add_expense">Ajouter une transaction</string>
+    <string name="profile_title">Profil</string>
+
+    <!-- Catégories de dépenses -->
+    <string name="category_food">Alimentation</string>
+    <string name="category_transport">Transport</string>
+    <string name="category_leisure">Loisirs</string>
+    <string name="category_housing">Logement</string>
+    <string name="category_health">Santé</string>
+    <string name="category_other">Autre</string>
+
+    <!-- Catégories de revenus -->
+    <string name="category_salary">Salaire</string>
+    <string name="category_gift">Cadeau</string>
+    <string name="category_shopping">Courses</string>
+</resources>
