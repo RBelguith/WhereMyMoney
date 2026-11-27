@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Identique à values/themes.xml : le thème est sombre dans tous les cas -->
+    <style name="Base.Theme.WhereMyMoney" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/primary_purple</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/purple_soft</item>
+        <item name="colorSecondary">@color/primary_purple</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/bg_dark</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+    </style>
+
+    <!-- Pastille de l'onglet actif dans la barre du bas -->
+    <style name="Widget.WMM.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:width">64dp</item>
+        <item name="android:height">36dp</item>
+        <item name="color">@color/nav_active_bg</item>
+    </style>
+</resources>

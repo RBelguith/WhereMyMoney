@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- L'onglet sélectionné passe en violet, les autres en gris -->
+    <item android:state_checked="true" android:color="@color/primary_purple" />
+    <item android:color="@color/text_secondary" />
+</selector>

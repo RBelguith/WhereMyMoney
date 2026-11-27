@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Palette claire (mode jour) -->
+    <color name="bg_dark">#F5F5F7</color>
+    <color name="bg_gradient_top">#FFFFFF</color>
+
+    <color name="card_dark">#FFFFFF</color>
+    <color name="card_dark_alt">#F0F0F5</color>
+    <color name="card_stroke">#D0D0DD</color>
+
+    <color name="primary_purple">#7B4FF0</color>
+    <color name="primary_purple_dark">#5B35E0</color>
+    <color name="primary_purple_light">#5B35E0</color>
+    <color name="purple_soft">#E8E0FF</color>
+    <color name="purple_glow">#C4B5FD</color>
+    <color name="nav_active_bg">#E0D6FF</color>
+
+    <color name="income_bg">#D6F0E0</color>
+    <color name="expense_bg">#F8D6DC</color>
+
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6B6B85</color>
+    <color name="text_muted">#9A9AB5</color>
+
+    <color name="income_green">#16A34A</color>
+    <color name="expense_red">#DC2626</color>
+    <color name="amber_warning">#D97706</color>
+
+    <color name="cat_food">#4CAF50</color>
+    <color name="cat_transport">#2196F3</color>
+    <color name="cat_leisure">#9C27B0</color>
+    <color name="cat_housing">#FF9800</color>
+    <color name="cat_health">#F44336</color>
+    <color name="cat_other">#607D8B</color>
+</resources>
